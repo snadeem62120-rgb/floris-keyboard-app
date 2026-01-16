@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GradleMigrationSettings" migrationVersion="1" />
+  <component name="GradleSettings">
+    <option name="linkedExternalProjectsSettings">
+      <GradleProjectSettings>
+        <option name="testRunner" value="CHOOSE_PER_TEST" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$/florisboard-main" />
+        <option name="gradleJvm" value="#JAVA_HOME" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/florisboard-main" />
+            <option value="$PROJECT_DIR$/florisboard-main/app" />
+            <option value="$PROJECT_DIR$/florisboard-main/lib" />
+            <option value="$PROJECT_DIR$/florisboard-main/lib/android" />
+            <option value="$PROJECT_DIR$/florisboard-main/lib/color" />
+            <option value="$PROJECT_DIR$/florisboard-main/lib/compose" />
+            <option value="$PROJECT_DIR$/florisboard-main/lib/kotlin" />
+            <option value="$PROJECT_DIR$/florisboard-main/lib/native" />
+            <option value="$PROJECT_DIR$/florisboard-main/lib/snygg" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+    </option>
+  </component>
+</project>

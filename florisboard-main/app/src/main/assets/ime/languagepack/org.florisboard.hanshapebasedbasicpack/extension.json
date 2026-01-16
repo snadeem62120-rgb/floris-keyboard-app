@@ -1,0 +1,25 @@
+{
+  "$": "ime.extension.languagepack",
+  "meta": {
+    "id": "org.florisboard.languagepack",
+    "version": "0.0.0",
+    "title": "Language Pack",
+    "description": "English and Urdu Support",
+    "maintainers": [ "patrickgold" ],
+    "license": "apache-2.0"
+  },
+  "items": [
+    {
+      "id": "en",
+      "label": "English",
+      "authors": [ "patrickgold" ],
+      "locale": "en"
+    },
+    {
+      "id": "ur",
+      "label": "Urdu (اردو)",
+      "authors": [ "mubashir-rehman" ],
+      "locale": "ur"
+    }
+  ]
+}

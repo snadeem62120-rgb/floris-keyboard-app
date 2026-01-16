@@ -1,0 +1,43 @@
+{
+  "$": "ime.extension.keyboard",
+  "meta": {
+    "id": "org.florisboard.localization",
+    "version": "0.2.0",
+    "title": "Localization",
+    "maintainers": [ "patrickgold" ],
+    "license": "apache-2.0"
+  },
+  "dependencies": [
+    "org.florisboard.layouts"
+  ],
+  "popupMappings": [
+    { "id": "en", "authors": [ "patrickgold" ] },
+    { "id": "ur-PK", "authors": [ "mubashir" ] }
+  ],
+  "subtypePresets": [
+    {
+      "languageTag": "en-US",
+      "composer": "org.florisboard.composers:appender",
+      "currencySet": "org.florisboard.currencysets:dollar",
+      "popupMapping": "org.florisboard.localization:en",
+      "preferred": {
+        "characters": "org.florisboard.layouts:qwerty",
+        "numeric": "org.florisboard.layouts:western_arabic",
+        "symbols": "org.florisboard.layouts:western",
+        "symbols2": "org.florisboard.layouts:western"
+      }
+    },
+    {
+      "languageTag": "ur-PK",
+      "composer": "org.florisboard.composers:appender",
+      "currencySet": "org.florisboard.currencysets:pakistani_rupee",
+      "popupMapping": "org.florisboard.localization:ur-PK",
+      "preferred": {
+        "characters": "org.florisboard.layouts:urdu_phonetic",
+        "numeric": "org.florisboard.layouts:western_arabic",
+        "symbols": "org.florisboard.layouts:western",
+        "symbols2": "org.florisboard.layouts:western"
+      }
+    }
+  ]
+}
